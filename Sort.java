@@ -1,9 +1,7 @@
 package dsa;
 
 final class Sort extends prop {
-    void quick(int[] arg) {
-
-    }
+    
 
     void insertion(int[] arg) {
         int size = arg.length;
@@ -30,9 +28,12 @@ final class Sort extends prop {
             swap(min, i, arg);
         }
     }
+
     void divideAndConcqure(int[] arg){
         divideAndConcqure(0, arg.length-1, arg);
     }
+
+    
     void divideAndConcqure(int low, int high, int[] arg) {
         if (!isSortedAsc(arg)) {
             

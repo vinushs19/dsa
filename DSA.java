@@ -18,11 +18,16 @@ public class DSA {
         System.out.println();
 
         // sort.insertion(val);
-        sort.divideAndConcqure(val);
+        // sort.divideAndConcqure(val);
+        sort.insertion(val);
 
         System.out.print("\n sorted:" + p.isSortedAsc(val));
         System.out.println();
         for (int val : val) {
+            if (val==20) {
+                System.out.print(val + "");
+            }
+            else
             System.out.print(val + ",");
         }
 
