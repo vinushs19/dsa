@@ -1,7 +1,6 @@
 package dsa;
 
-
-sealed class prop permits Sort{
+sealed class prop permits Sort {
     public void swap(int minindex, int maxindex, int[] arg) {
         int temp = arg[maxindex];
         arg[maxindex] = arg[minindex];
@@ -35,7 +34,7 @@ sealed class prop permits Sort{
         return minIndex;
     }
 
-    static  public boolean isSortedAsc(int arg[]) {
+    public boolean isSortedAsc(int arg[]) {
         for (int i = 0; i < arg.length - 1; i++) {
             if (arg[i] > arg[i + 1]) {
                 return false;
@@ -47,6 +46,4 @@ sealed class prop permits Sort{
         return true;
     }
 
-    
 }
- 
