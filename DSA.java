@@ -11,25 +11,31 @@ public class DSA {
     static prop p = new prop();
 
     public static void main(String[] args) {
-        System.out.print("\n sorted:" + p.isSortedAsc(val) + "\n");
-        for (int val : val) {
-            System.out.print(val + ",");
-        }
-        System.out.println();
-
-        // sort.insertion(val);
-        // sort.divideAndConcqure(val);
-        sort.insertion(val);
-
-        System.out.print("\n sorted:" + p.isSortedAsc(val));
-        System.out.println();
-        for (int val : val) {
-            if (val==20) {
-                System.out.print(val + "");
-            }
-            else
-            System.out.print(val + ",");
-        }
+        boolean t=true;
+        // for(int i=0;t;i++){
+        //     if (i>=5) {
+        //         t=false;
+                
+        //     }
+        //     System.out.println(i);
+        // }
+        // int n=10002222%100;
+        // System.out.println(n);
+        int num=10000;
+        int new_num=0;
+    //    for(int i=0;num!=0;i++){
+    //     if (num==0) {
+    //         break;
+            
+    //     }
+    //     num-=new_num;
+    //     new_num=num%10;
+    //     num/=10;
+        String s="last";
+        s="f"+s;
+        System.out.print(s);
+        
+    //    }
 
     }
 }
