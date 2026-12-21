@@ -1,8 +1,8 @@
 package dsa;
 
 final class Sort extends prop {
-    void merge(){
-        
+    void merge(int[] arg){
+
 
     }
     
