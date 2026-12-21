@@ -31,9 +31,10 @@ public class DSA {
     //     num-=new_num;
     //     new_num=num%10;
     //     num/=10;
-        String s="last";
-        s="f"+s;
+        StringBuilder s=new StringBuilder("2");
+        s.insert(0,"1");
         System.out.print(s);
+        String ss=s.toString();
         
     //    }
 
