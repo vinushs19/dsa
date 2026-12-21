@@ -1,6 +1,10 @@
 package dsa;
 
 final class Sort extends prop {
+    void merge(){
+        
+
+    }
     
 
     void insertion(int[] arg) {
