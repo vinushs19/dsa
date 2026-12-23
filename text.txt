@@ -1,0 +1,1 @@
+echo Hello World > text.txt && notepad text.txt

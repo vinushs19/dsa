@@ -17,7 +17,7 @@ git status --porcelain | findstr . >nul
 if %errorlevel% equ 0 (
     echo [%time%] Changes detected. Committing offline...
     git add -A
-    git commit -m "Auto-commit: %date% %time%"
+    git commit -m ": %date% %time%"
     echo [%time%] Done!
     echo.
 )
