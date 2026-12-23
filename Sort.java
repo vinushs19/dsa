@@ -1,7 +1,7 @@
 package dsa;
 
 final class Sort extends prop {
-    int cc = 0;
+
 
     void merge(int[] arg) {
         int l = 0;
@@ -15,37 +15,58 @@ final class Sort extends prop {
             int mid = (l + r) / 2;
             merge(arg, l, mid);
             merge(arg, mid + 1, r);
+            merging(arg, l, mid, r);
 
         }
-        System.out.println(++cc);
+        
 
     }
 
     void merging(int[] arg, int l, int mid, int r) {
-        int[] larg=new int[mid-l];
-        int[] rarg=new int[r-mid];
-        int[] farg=new int[r];
-        int i=0,j=0,k=0;
-        while (l<r) {
-            if (larg[i]>rarg[j]) {
+    // 1. Correct sizes for subarrays
+    int n1 = mid - l + 1;
+    int n2 = r - mid;
 
-                farg[k]=rarg[j];
-                k++;
-                j++;
+    int[] larg = new int[n1];
+    int[] rarg = new int[n2];
 
-                
-            }
-            else if (larg[i]<rarg[j]) {
-                farg[k]=rarg[i];
-                k++;
-                i++;
-
-                
-            }
-            
-        }
-    
+    // 2. Copy data from original array into temp arrays
+    for (int i = 0; i < n1; i++) {
+        larg[i] = arg[l + i];
     }
+    for (int j = 0; j < n2; j++) {
+        rarg[j] = arg[mid + 1 + j];
+    }
+
+    // 3. Merge temp arrays back into arg[l..r]
+    int i = 0, j = 0;
+    int k = l; // Start at l, not 0
+
+    while (i < n1 && j < n2) {
+        if (larg[i] <= rarg[j]) { // Use <= to handle duplicates
+            arg[k] = larg[i];
+            i++;
+        } else {
+            arg[k] = rarg[j];
+            j++;
+        }
+        k++;
+    }
+
+    // 4. Copy any remaining elements of larg[]
+    while (i < n1) {
+        arg[k] = larg[i];
+        i++;
+        k++;
+    }
+
+    // 5. Copy any remaining elements of rarg[]
+    while (j < n2) {
+        arg[k] = rarg[j];
+        j++;
+        k++;
+    }
+}
 
     void insertion(int[] arg) {
         int size = arg.length;
