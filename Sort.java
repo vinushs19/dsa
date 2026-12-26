@@ -53,6 +53,7 @@ final class Sort extends prop {
         k++;
     }
 
+    // 4. Copy any remaining elements of larg[]
     while (i < n1) {
         arg[k] = larg[i];
         i++;
@@ -84,7 +85,7 @@ final class Sort extends prop {
 
         }
     }
-
+    
 
     void selectiont(int[] arg) {
 
