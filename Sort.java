@@ -23,7 +23,6 @@ final class Sort extends prop {
     }
 
     void merging(int[] arg, int l, int mid, int r) {
-    // 1. Correct sizes for subarrays
     int n1 = mid - l + 1;
     int n2 = r - mid;
 
