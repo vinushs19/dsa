@@ -40,7 +40,6 @@ final class Sort extends prop {
         while (i < n1 && j < n2) {
             if (larg[i] <= rarg[j]) {
                 arg[k] = larg[i];
-                
                 i++;
             } else {
                 arg[k] = rarg[j];
