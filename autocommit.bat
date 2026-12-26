@@ -1,11 +1,39 @@
+@REM @echo off
+@REM title Git Auto-Commit Watcher
+
+@REM :: Change to your project folder (if running this file from outside the folder)
+@REM :: cd /d "C:\path\to\your\folder"
+
+@REM :: How often to check for changes (in seconds)
+@REM set INTERVAL=0.5
+
+@REM echo Watching "%cd%" for changes...
+@REM echo Press Ctrl+C to stop.
+@REM echo.
+
+@REM :loop
+@REM :: Check if there are any modified, added, or deleted files
+@REM git status --porcelain | findstr . >nul
+@REM if %errorlevel% equ 0 (
+@REM     echo [%time%] Changes detected. Committing offline...
+@REM     git add -A
+@REM     git commit -m ": %date% %time%"
+@REM     echo [%time%] Done!
+@REM     echo.
+@REM )
+
+@REM :: Wait before checking again
+@REM timeout /t %INTERVAL% /nobreak >nul
+@REM goto loop
+
 @echo off
 title Git Auto-Commit Watcher
 
 :: Change to your project folder (if running this file from outside the folder)
 :: cd /d "C:\path\to\your\folder"
 
-:: How often to check for changes (in seconds)
-set INTERVAL=1
+:: How often to check for changes (in milliseconds: 500 = 0.5 seconds)
+set INTERVAL=500
 
 echo Watching "%cd%" for changes...
 echo Press Ctrl+C to stop.
@@ -23,5 +51,5 @@ if %errorlevel% equ 0 (
 )
 
 :: Wait before checking again
-timeout /t %INTERVAL% /nobreak >nul
+powershell -NoProfile -Command "Start-Sleep -Milliseconds %INTERVAL%"
 goto loop
