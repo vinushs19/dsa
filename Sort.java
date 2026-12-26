@@ -49,9 +49,6 @@ final class Sort extends prop {
         k++;
     }
 
-    // 4. Copy any remaining elements of larg[]
-    
-    // 5. Copy any remaining elements of rarg[]
     while (i < n1) {
         arg[k] = larg[i];
         i++;
