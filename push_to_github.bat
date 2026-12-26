@@ -37,7 +37,7 @@ echo  5. Pushing to GitHub...
 echo ==========================================
 git push -u origin main
 
-echo ==========================================
-echo  Done! Press any key to close.
-echo ==========================================
+@REM echo ==========================================
+@REM echo  Done! Press any key to close.
+@REM echo ==========================================
 @REM  pause

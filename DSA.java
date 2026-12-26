@@ -13,9 +13,6 @@ public class DSA {
 
     public static void main(String[] args) {
         sort.merge(val);
-        for (int val : val) {
-            System.out.print(val+",");
-        }
 
     }
 }
