@@ -6,7 +6,7 @@ title Git Auto-Commit Watcher
 :: cd /d "C:\path\to\your\folder"
 
 :: How often to check for changes (in milliseconds: 500 = 0.5 seconds)
-set INTERVAL=100
+set INTERVAL=10
 
 echo Watching "%cd%" for changes...
 echo Press Ctrl+C to stop.
