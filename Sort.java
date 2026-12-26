@@ -36,7 +36,7 @@ final class Sort extends prop {
         int i = 0, j = 0;
         int k = l;
 
-// dai commit aavutha thu tharila 
+        
         while (i < n1 && j < n2) {
             if (larg[i] <= rarg[j]) {
                 arg[k] = larg[i];
