@@ -2,7 +2,6 @@ package dsa;
 
 final class Sort extends prop {
 
-
     void merge(int[] arg) {
         int l = 0;
         int r = arg.length - 1;
@@ -18,50 +17,48 @@ final class Sort extends prop {
             merging(arg, l, mid, r);
 
         }
-        
 
     }
 
     void merging(int[] arg, int l, int mid, int r) {
-    int n1 = mid - l + 1;
-    int n2 = r - mid;
+        int n1 = mid - l + 1;
+        int n2 = r - mid;
 
-    int[] larg = new int[n1];
-    int[] rarg = new int[n2];
-    for (int i = 0; i < n1; i++) {
-        larg[i] = arg[l + i];
-    }
-    for (int j = 0; j < n2; j++) {
-        rarg[j] = arg[mid + 1 + j];
-    }
+        int[] larg = new int[n1];
+        int[] rarg = new int[n2];
+        for (int i = 0; i < n1; i++) {
+            larg[i] = arg[l + i];
+        }
+        for (int j = 0; j < n2; j++) {
+            rarg[j] = arg[mid + 1 + j];
+        }
 
-    int i = 0, j = 0;
-    int k = l; 
+        int i = 0, j = 0;
+        int k = l;
 
-    while (i < n1 && j < n2) {
-        if (larg[i] <= rarg[j]) { 
+        while (i < n1 && j < n2) {
+            if (larg[i] <= rarg[j]) {
+                arg[k] = larg[i];
+                i++;
+            } else {
+                arg[k] = rarg[j];
+                j++;
+            }
+            k++;
+        }
+
+        while (i < n1) {
             arg[k] = larg[i];
             i++;
-        } else {
+            k++;
+        }
+
+        while (j < n2) {
             arg[k] = rarg[j];
             j++;
+            k++;
         }
-        k++;
     }
-
-    while (i < n1) {
-        arg[k] = larg[i];
-        i++;
-        k++;
-    }
-
-
-    while (j < n2) {
-        arg[k] = rarg[j];
-        j++;
-        k++;
-    }
-}
 
     void insertion(int[] arg) {
         int size = arg.length;
@@ -80,7 +77,6 @@ final class Sort extends prop {
 
         }
     }
-    
 
     void selectiont(int[] arg) {
 
