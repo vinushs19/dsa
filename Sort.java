@@ -29,8 +29,6 @@ final class Sort extends prop {
 
     int[] larg = new int[n1];
     int[] rarg = new int[n2];
-
-    // 2. Copy data from original array into temp arrays
     for (int i = 0; i < n1; i++) {
         larg[i] = arg[l + i];
     }
