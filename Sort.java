@@ -40,7 +40,7 @@ final class Sort extends prop {
 
     // 3. Merge temp arrays back into arg[l..r]
     int i = 0, j = 0;
-    int k = l; // Start at l, not 0
+    int k = l; 
 
     while (i < n1 && j < n2) {
         if (larg[i] <= rarg[j]) { 
