@@ -38,6 +38,7 @@ final class Sort extends prop {
         rarg[j] = arg[mid + 1 + j];
     }
 
+    // 3. Merge temp arrays back into arg[l..r]
     int i = 0, j = 0;
     int k = l; 
 
