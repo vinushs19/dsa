@@ -43,7 +43,7 @@ final class Sort extends prop {
     int k = l; // Start at l, not 0
 
     while (i < n1 && j < n2) {
-        if (larg[i] <= rarg[j]) { // Use <= to handle duplicates
+        if (larg[i] <= rarg[j]) { 
             arg[k] = larg[i];
             i++;
         } else {
