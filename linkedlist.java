@@ -1,4 +1,4 @@
-// 1. Node class representing each element in the list
+
 class Node {
     int data;
     Node next;
