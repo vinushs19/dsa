@@ -12,7 +12,7 @@ class linkedlist {
         else{
             Node ref=head;
             while (ref.next!=null) {
-                ref
+                ref=ref.n
                 
             }
         }
