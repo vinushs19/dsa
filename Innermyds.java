@@ -5,7 +5,7 @@ class myds {
 
 }
 class linkedlist {
-    node head=ne
+    node head=new node();
     linkedlist(){
 
     }
