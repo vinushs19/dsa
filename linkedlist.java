@@ -56,6 +56,7 @@ class linkedlist {
             add(refh.data);
             if (refh.data==exist) {
                 
+                
             }
             
         }
