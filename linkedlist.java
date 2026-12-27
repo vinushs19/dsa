@@ -29,7 +29,7 @@ class linkedlist {
             p=p.next;
             
         }
-        if (p==null) {
+        if (head==null) {
             System.out.println("Null");
             
         }
