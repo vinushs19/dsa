@@ -13,7 +13,7 @@ class linkedlist {
     }
     node main=head;
     void add(int data){
-        
+        if
         
 
     }
