@@ -22,7 +22,9 @@ class linkedlist {
 
     // Helper method to display the list
     public void printList() {
-        
+        while (condition) {
+            
+        }
     }
 
 }
