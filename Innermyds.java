@@ -15,11 +15,11 @@ class linkedlist {
         sum.data=data;
         while (main.next!=null) {
             main.next=sum;
-            
+            head=main;
         }
         if(main.next==null){
             
-            head=main;
+            
         }
         else{
 
