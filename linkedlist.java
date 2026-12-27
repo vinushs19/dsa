@@ -27,6 +27,7 @@ class linkedlist {
         while (p!=null) {
             System.out.print(p.data+" ");
             
+            
         }
     }
 
