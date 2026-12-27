@@ -26,6 +26,7 @@ class linkedlist {
         Node p=head;
         while (p!=null) {
             
+            
         }
     }
 
