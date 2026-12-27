@@ -8,7 +8,8 @@ class linkedlist {
 
 
     
-} class Innermyds {
+}
+ class Innermyds {
 
     
 }
