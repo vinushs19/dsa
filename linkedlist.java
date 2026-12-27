@@ -9,6 +9,7 @@ class linkedlist {
             head=newn;
             
         }
+        
        
     }
 
