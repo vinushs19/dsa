@@ -34,7 +34,7 @@ class node {
     int data;
     node next;
     node(){
-        this.
+        this.data=data
     }
 
 }
