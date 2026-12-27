@@ -11,6 +11,7 @@ class linkedlist {
         }
         else{
             Node ref=head;
+            
         }
        
     }
