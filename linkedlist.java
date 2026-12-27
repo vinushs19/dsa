@@ -53,7 +53,7 @@ class linkedlist {
         
         Node refh=head;
         while (refh!=null) {
-            add(re);
+            add(refh.);
             
         }
     }
