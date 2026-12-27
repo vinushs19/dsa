@@ -18,7 +18,7 @@ public class DSA {
             l.add(++i);
        
         
-        l.printList();
+        
         }
         
     }
