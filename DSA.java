@@ -14,7 +14,7 @@ public class DSA {
     public static void main(String[] args) {
         linkedlist l=new linkedlist();
         int i=0;
-        System.out.println();
+        System.out.println("mm");
         while (i<=10) {
             l.add(++i);  
         }
