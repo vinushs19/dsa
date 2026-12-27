@@ -11,7 +11,7 @@ class linkedlist {
         }
         else{
             Node ref=head;
-            while (condition) {
+            while (ref) {
                 
             }
         }
