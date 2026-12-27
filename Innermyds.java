@@ -12,7 +12,7 @@ class linkedlist {
 
     }
     void add(int data){
-        h
+        head.n
 
     }
 
