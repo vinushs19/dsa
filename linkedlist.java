@@ -15,7 +15,7 @@ class linkedlist {
                 ref=ref.next;
                 
             }
-            re
+            ref.next=
         }
        
     }
