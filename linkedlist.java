@@ -29,7 +29,7 @@ class linkedList {
 
     // 3. Main method to run and test the code
     public static void mmain(String[] args) {
-        LinkedList list = new LinkedList();
+        linkedList list = new LinkedList();
         list.add(10);
         list.add(20);
         list.add(30);
