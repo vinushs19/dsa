@@ -10,7 +10,7 @@ class linkedlist {
     
 }
  class node {
-    int val
+    int val;
 
     
 }
