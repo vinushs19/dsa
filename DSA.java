@@ -15,7 +15,7 @@ public class DSA {
         linkedlist l=new linkedlist(70);
         int i=0;
         // while (true) {
-            l.add(i++);
+            l.add(++i++);
         
         String s=l.toString();
         System.out.println(s);
