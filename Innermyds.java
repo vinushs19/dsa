@@ -17,10 +17,7 @@ class linkedlist {
             main.next=sum;
             head=main;
         }
-        if(main.next==null){
-            
-            
-        }
+        
         else{
 
         }
