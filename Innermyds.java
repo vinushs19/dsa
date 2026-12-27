@@ -18,9 +18,7 @@ class linkedlist {
             head=main;
         }
         
-        else{
-
-        }
+        
 
         
 
