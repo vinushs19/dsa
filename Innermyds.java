@@ -5,7 +5,7 @@ class myds {
 
 }
 class linkedlist {
-    void add(){}
+    void add(int data){}
 
 
     
