@@ -20,7 +20,7 @@ public class DSA {
         
         l.print();
         // }
-        l.toString()
+        l.toString();
         
     }
 }
