@@ -59,7 +59,7 @@ class linkedlist {
             temref=temref.next;
             head=head.next;
         }
-        
+        head=
 
         
     }
