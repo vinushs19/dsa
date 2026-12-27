@@ -4,10 +4,7 @@ class myds {
     
 
 }
-/**
- * Innermyds
- */
-public class Innermyds {
+class Innermyds {
 
     
 }
