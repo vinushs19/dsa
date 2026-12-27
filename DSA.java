@@ -9,7 +9,7 @@ public class DSA {
     // static int val[] = { 10,50, 4, 5, 1 };
     static int randomInt;
     static int vals[] = IntStream.range(1, 100).toArray();
-    static prop p = new prop();
+    static Prop p = new prop();
 
     public static void main(String[] args) {
         sort.merge(val);
