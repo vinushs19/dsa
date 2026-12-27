@@ -51,7 +51,7 @@ class linkedlist {
 
     public void delet(int exist) {
          Node dum = head;
-         
+         nod
         while (dum!=null) {
 
             dum=dum.next;
