@@ -64,6 +64,7 @@ class linkedlist {
             refh1=refh1.next;
             if (refh==null) {
                 
+                
             }
             
         }
