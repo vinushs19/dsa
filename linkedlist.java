@@ -28,7 +28,7 @@ class linkedList {
     }
 
     // 3. Main method to run and test the code
-    public static void main(String[] args) {
+    public static void mmain(String[] args) {
         LinkedList list = new LinkedList();
         list.add(10);
         list.add(20);
