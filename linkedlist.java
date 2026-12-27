@@ -1,4 +1,5 @@
 package dsa;
+
 class linkedlist {
     Node head = null;
 
