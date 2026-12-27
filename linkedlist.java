@@ -29,6 +29,7 @@ class linkedlist {
             p=p.next;
             
         }
+        
     }
 
 }
