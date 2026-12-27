@@ -55,7 +55,7 @@ class linkedlist {
         while (dum!=null) {
 
             dum=dum.next;
-            dum2=dum2.n
+            dum2=dum2.next;
             
         }
         
