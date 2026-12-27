@@ -13,6 +13,7 @@ public class DSA {
 
     public static void main(String[] args) {
         linkedlist l=new linkedlist(70);
+        
         l.add(5);
         
         
