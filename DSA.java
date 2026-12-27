@@ -20,7 +20,7 @@ public class DSA {
             l.add(val[i]);
             i++;
         }
-        l.insert(10,9);
+        // l.insert(10,9);
         l.printList();
         l.delet(4);
         l.printList();
