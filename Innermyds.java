@@ -21,7 +21,7 @@ class linkedlist {
     }
     void  print (){
         node nn=head;
-        while (nn.next!=) {
+        while (nn.next!=null) {
             
         }
     }
