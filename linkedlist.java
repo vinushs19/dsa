@@ -1,7 +1,7 @@
 package dsa;
 
 class linkedlist {
-    node head = new node(null);
+    node head = new node(5);
 
     linkedlist(int data) {
         head.data = data;
