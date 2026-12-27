@@ -54,6 +54,9 @@ class linkedlist {
         Node refh=head;
         while (refh!=null) {
             add(refh.data);
+            if (condition) {
+                
+            }
             
         }
     }
