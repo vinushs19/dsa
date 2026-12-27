@@ -7,17 +7,17 @@ class linkedlist {
         head.data = data;
     }
 
-    node main = head;
+    // node main = head;
 
-    void add(int data) {
-        node sum = new node(data);
+    // void add(int data) {
+    //     node sum = new node(data);
         
-        while (main.next != null) {
-            main = main.next;
-        }
-        main.next = sum;
-        head = main;
-    }
+    //     while (main.next != null) {
+    //         main = main.next;
+    //     }
+    //     main.next = sum;
+    //     head = main;
+    // }
 
     void print() {
         node nn = head;
