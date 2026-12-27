@@ -62,7 +62,6 @@ class linkedlist {
 
             
            } 
-
             dum=dum.next;
             
             
