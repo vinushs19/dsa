@@ -19,7 +19,7 @@ class linkedlist {
         main.next=sum;
         head=main;
     }
-    vo
+    void  print 
 
 
     
