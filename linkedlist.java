@@ -60,6 +60,7 @@ class linkedlist {
             head=head.next;
         }
         
+        
     }
 
 }
