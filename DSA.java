@@ -22,7 +22,7 @@ public class DSA {
         }
         // l.insert(10,9);
         l.printList();
-        l.delet(4);
+        l.delet(10);
         l.printList();
 
     }
