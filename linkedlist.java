@@ -49,7 +49,7 @@ class linkedlist {
 
     }
 
-    public void delet(int i) {
+    public void delet(int exist) {
         
     }
 
