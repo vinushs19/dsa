@@ -14,11 +14,11 @@ class linkedlist {
         node sum=new node();
         sum.data=data;
         while (main.next!=null) {
-            
+            main.next=sum;
             
         }
         if(main.next==null){
-            main.next=sum;
+            
             head=main;
         }
         else{
