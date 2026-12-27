@@ -60,6 +60,7 @@ class linkedlist {
                 continue;}
             insert(,refh.data);
             refh=refh.next;
+            refh1=
             
         }
     }
