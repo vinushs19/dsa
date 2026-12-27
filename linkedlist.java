@@ -14,7 +14,7 @@ class linkedlist {
 
 }
 
-final class Node {
+class Node {
     int data;
     Node next;
 
