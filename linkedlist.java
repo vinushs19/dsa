@@ -51,6 +51,7 @@ class linkedlist {
 
     public void delet(int exist) {
         Node tem1=new Node(1);
+        N
         
         Node tem2=new Node(1);
          while (head.data!=exist) {
