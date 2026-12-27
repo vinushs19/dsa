@@ -24,7 +24,7 @@ class linkedlist {
         while (nn.next!=null) {
             System.out.println();
             System.out.print(nn.data);
-            nn=
+            nn=nn.n
         }
     }
 
