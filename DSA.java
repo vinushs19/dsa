@@ -16,9 +16,7 @@ public class DSA {
         int i=0;
         // while (true) {
             l.add(++i);
-        
-        String s=l.toString();
-        System.out.println(s);
+       
         
         l.printList();
         // }
