@@ -10,6 +10,7 @@ class linkedlist {
     
 }
  class node {
+    int
 
     
 }
