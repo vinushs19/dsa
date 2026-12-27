@@ -17,7 +17,7 @@ class linkedlist {
            
         }
         main.next=sum;
-            head=main;
+        head=main;
         
         
 
