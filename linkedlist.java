@@ -52,7 +52,7 @@ class linkedlist {
     public void delet(int exist) {
         
         Node refh=head;
-        
+        refh=refh.n
 
         
     }
