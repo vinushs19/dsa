@@ -15,10 +15,7 @@ public class DSA {
         linkedlist l=new linkedlist();
         int i=0;
         while (i<=10) {
-            l.add(++i);
-       
-        
-        
+            l.add(++i);  
         }
         l.printList();
         
