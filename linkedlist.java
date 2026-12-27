@@ -53,7 +53,8 @@ class linkedlist {
         
         Node refh=head;
         while (refh!=null) {
-            if (refh.data==exist) {continue;}
+            if (refh.data==exist) {
+                continue;}
             insert(1,2);
             refh=refh.next;
             
