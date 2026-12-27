@@ -23,7 +23,7 @@ class linkedlist {
     // Helper method to display the list
     public void printList() {
         
-        Node while () {
+        Node pwhile () {
             
         }
     }
