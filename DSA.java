@@ -21,7 +21,5 @@ public class DSA {
         l.printList();
         
         
-        System.out.println("mm");
-        
     }
 }
