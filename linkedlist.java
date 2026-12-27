@@ -53,7 +53,9 @@ class linkedlist {
          Node dum = head;
          Node dum2=head;
         while (dum!=null) {
-            System.out.println(dum.data+"\n"+dum2.data);
+           if (condition) {
+            
+           } System.out.println(dum.data+"\n"+dum2.data);
 
             dum=dum.next;
             dum2=dum2.next;
