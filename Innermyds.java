@@ -13,12 +13,15 @@ class linkedlist {
     void add(int data){
         node sum=new node();
         sum.data=data;
+        while (condition) {
+            
+        }
         if(main.next==null){
             main.next=sum;
             head=main;
         }
         else{
-            
+
         }
 
         
