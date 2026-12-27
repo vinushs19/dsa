@@ -16,7 +16,8 @@ class linkedlist {
         while (main.next!=null) {
            
         }
-        
+         main.next=sum;
+            head=main;
         
         
 
