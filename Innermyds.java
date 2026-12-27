@@ -5,7 +5,9 @@ class myds {
 
 }
 class linkedlist {
-    linkedlist(){}
+    linkedlist(){
+        
+    }
     void add(int data){
 
     }
