@@ -4,7 +4,7 @@ class myds {
     
 
 }
-class Innermyds {
+class linked {
 
     
 }
