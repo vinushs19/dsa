@@ -1,36 +1,37 @@
 package dsa;
 
-
 class linkedlist {
-    node head=new node();
-    linkedlist(int data){
-        head.data=data;}
+    node head = new node();
 
-    node main=head;
-    void add(int data){
-        node sum=new node();
-        sum.data=data;
-        while (main.next!=null) {
-            main=main.next;
-        }
-        main.next=sum;
-        head=main;
+    linkedlist(int data) {
+        head.data = data;
     }
-    void  print (){
-        node nn=head;
-        while (nn.next!=null) {
+
+    node main = head;
+
+    void add(int data) {
+        node sum = new node();
+        sum.data = data;
+        while (main.next != null) {
+            main = main.next;
+        }
+        main.next = sum;
+        head = main;
+    }
+
+    void print() {
+        node nn = head;
+        while (nn.next != null) {
             System.out.println();
             System.out.print(nn.data);
-            nn=nn.next;
+            nn = nn.next;
         }
     }
 
-
-    
 }
- class node {
+
+class node {
     int data;
     node next;
 
-    
 }
