@@ -12,7 +12,7 @@ public class DSA {
     static Prop p = new Prop();
 
     public static void main(String[] args) {
-        linkedlist l=new l
+        linkedlist l=new linkedlist(randomInt)
         sort.merge(val);
 
     }
