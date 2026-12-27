@@ -57,6 +57,7 @@ class linkedlist {
             tem1=head;
             
             
+            
          }
         
     }
