@@ -21,6 +21,7 @@ public class DSA {
             i++;
         }
         l.insert(10,9);
+        l.printList();
         l.delet(9);
         l.printList();
 
