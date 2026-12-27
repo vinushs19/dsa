@@ -27,6 +27,7 @@ class linkedlist {
             System.out.print(nn.data);
             nn = nn.next;
         }
+        System.out.print(nn.data);
     }
 
 }
