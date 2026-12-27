@@ -59,7 +59,9 @@ class linkedlist {
             if (head.data==exist) {
                 
             }
-            else
+            else{tem11=head;
+            tem11=tem11.next;
+            head=head.next;}
 
             
             
