@@ -13,7 +13,7 @@ class linkedlist {
     void add(int data){
         node sum=new node();
         sum.data=data;
-        while (main.n) {
+        while (main.next!) {
             
         }
         if(main.next==null){
