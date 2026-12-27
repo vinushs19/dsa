@@ -27,7 +27,7 @@ class linkedList {
         System.out.println("null");
     }
 
-    // 3. Main method to run and test the code
+    
 
 }
 class Node {
