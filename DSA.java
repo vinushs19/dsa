@@ -15,6 +15,14 @@ public class DSA {
         linkedlist l=new linkedlist(70);
         l.add(5);
         l.add(15);
+        l.add(15);
+        l.add(15);
+        l.add(15);
+        l.add(15);
+        l.add(15);
+        l.add(15);
+        l.add(15);
+        l.add(15);
         l.print();
     }
 }
