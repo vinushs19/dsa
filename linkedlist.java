@@ -56,7 +56,7 @@ class linkedlist {
            if (dum.data==exist) {
             dum2=dum2.next;
             dum=dum2;
-            System.out.println(dum.data+"\n"+dum2.data);
+            System.out.println(dum.data++dum2.data);
 
             
            } 
