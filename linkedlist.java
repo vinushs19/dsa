@@ -4,6 +4,7 @@ class linkedlist {
     Node head = null;
 
     public void add(int data) {
+        
        
     }
 
