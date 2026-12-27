@@ -9,7 +9,7 @@ class linkedlist {
 
     
 }
- class  {
+ class node {
 
     
 }
