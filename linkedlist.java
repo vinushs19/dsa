@@ -52,7 +52,7 @@ class linkedlist {
     public void delet(int exist) {
          Node dum = head;
          Node dum2=new Node(1);
-         dum=dum2;
+         head=dum2;
         // while (dum!=null) {
           
             
