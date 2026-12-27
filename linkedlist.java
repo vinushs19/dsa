@@ -33,7 +33,7 @@ class linkedlist {
 class node {
     int data;
     node next;
-    node(int data ||null){
+    node(int data || null){
         this.data=data;
         this.next=null;
     }
