@@ -6,7 +6,7 @@ class linkedlist {
     public void add(int data) {
         Node newn=new Node(data);
         if (head==null) {
-            head=n
+            head=newn;
             
         }
        
