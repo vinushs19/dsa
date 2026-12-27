@@ -55,7 +55,7 @@ class linkedlist {
         while (refh!=null) {
             add(refh.data);
             if (refh.data==exist) {
-                continue
+                continue;
                 
             }
             
