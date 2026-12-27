@@ -56,6 +56,7 @@ class linkedlist {
          while (head.data!=exist) {
             
             
+            
          }
         
     }
