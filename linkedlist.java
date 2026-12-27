@@ -5,6 +5,7 @@ class linkedlist {
 
     public void add(int data) {
         
+
        
     }
 
