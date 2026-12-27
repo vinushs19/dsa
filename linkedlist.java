@@ -56,7 +56,7 @@ class linkedlist {
             if (exist==dum.data) {
                 dum2=dum2.next;
                 if (dum2==null) {
-                    dum=d
+                    dum=dum2;
                     
                 }
                 dum=dum2.next;
