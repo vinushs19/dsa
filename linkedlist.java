@@ -50,7 +50,7 @@ class linkedlist {
     }
 
     public void delet(int exist) {
-        Node
+        Node 
          while (head!=null) {
             
          }
