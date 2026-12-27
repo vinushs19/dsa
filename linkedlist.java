@@ -56,6 +56,7 @@ class linkedlist {
            if (dum.data==9) {
             System.out.println(dum.data+"\n"+dum2.data);
             
+            
            } 
 
             dum=dum.next;
