@@ -8,11 +8,7 @@ class linkedlist {
 
 
     
-}
-/**
- * Innermyds
- */
-public class Innermyds {
+} class Innermyds {
 
     
 }
