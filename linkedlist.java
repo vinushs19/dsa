@@ -30,7 +30,7 @@ class linkedlist {
             
         }
         if (p==null) {
-            System.out.println("");
+            System.out.println("Nu");
             
         }
     }
