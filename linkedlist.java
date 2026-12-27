@@ -24,7 +24,7 @@ class linkedlist {
     public void printList() {
         
         Node p=head;
-        while (p!=nu) {
+        while (p!=null) {
             
         }
     }
