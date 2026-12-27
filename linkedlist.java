@@ -57,7 +57,7 @@ class linkedlist {
             System.out.println(dum.data);
             dum2=dum2.next;
             dum=dum2;
-            System.out.println(dum.datadum2.data);
+            System.out.println(dum2.data);
 
             
            } 
