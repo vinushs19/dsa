@@ -54,7 +54,7 @@ class linkedlist {
         
         Node tem2=new Node(1);
          while (head!=null) {
-            tem1
+            tem1=
             
          }
         
