@@ -56,7 +56,7 @@ class linkedlist {
         Node tem2=new Node(1);
          while (head!=null) {
             temref=head;
-            tem11=tem11.next;
+            temref=tem11.next;
             head=head.next;
         }
 
