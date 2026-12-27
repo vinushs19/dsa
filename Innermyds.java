@@ -23,6 +23,7 @@ class linkedlist {
         node nn=head;
         while (nn.next!=null) {
             
+            
         }
     }
 
