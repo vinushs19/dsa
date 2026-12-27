@@ -53,6 +53,7 @@ class linkedlist {
          Node dum = head;
         while (dum!=null) {
             
+            
         }
         
     }
