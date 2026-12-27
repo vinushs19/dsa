@@ -62,7 +62,9 @@ class linkedlist {
             insert(refh1.data,refh.data);
             refh=refh.next;
             refh1=refh1.next;
-            if
+            if (condition) {
+                
+            }
             
         }
     }
