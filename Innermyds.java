@@ -5,7 +5,8 @@ class myds {
 
 }
 class linkedlist {
-    
+
 
     
 }
+cl
