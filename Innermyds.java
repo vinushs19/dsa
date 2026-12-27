@@ -7,7 +7,7 @@ class myds {
 class linkedlist {
     node head=new node();
     linkedlist(int data){
-        head.d
+        head.data=
 
 
     }
