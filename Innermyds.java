@@ -17,8 +17,9 @@ class linkedlist {
         sum.data=data;
         if(main.next==null){
             main.next=sum;
+            
         }
-        
+
         
 
     }
