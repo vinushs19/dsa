@@ -1,9 +1,6 @@
 package dsa;
 
-class myds {
-    
 
-}
 class linkedlist {
     node head=new node();
     linkedlist(int data){
