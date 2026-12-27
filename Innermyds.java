@@ -18,10 +18,6 @@ class linkedlist {
         }
         main.next=sum;
         head=main;
-        
-        
-
-        
 
     }
 
