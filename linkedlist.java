@@ -1,5 +1,4 @@
 
-// 2. LinkedList class containing the add method from your image
 class linkedList {
     Node head = null;
 
