@@ -59,6 +59,7 @@ class linkedlist {
             if (head.data==exist) {
                 
             }
+            e
 
             
             
