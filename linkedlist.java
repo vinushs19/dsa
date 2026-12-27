@@ -57,7 +57,7 @@ class linkedlist {
          while (head.data!=exist) {
             tem11=head;
             tem11=tem11.next;
-            
+            h
 
             
             
