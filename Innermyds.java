@@ -7,6 +7,7 @@ class myds {
 class linkedlist {
     node head=new node();
     linkedlist(){
+        
 
     }
     void add(int data){
