@@ -16,7 +16,7 @@ class linkedlist {
         node sum=new node();
         sum.data=data;
         if(main.next==null){
-            main.next=
+            main.next=sum;
         }
         
 
