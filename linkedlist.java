@@ -59,7 +59,7 @@ class linkedlist {
                     dum=dum2;
                     
                 }
-                dum=dum2.next;
+                dum=dum2;
                 
             }
 
