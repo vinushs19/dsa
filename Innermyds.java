@@ -11,7 +11,7 @@ class linkedlist {
 }
  class node {
     int val;
-    
+    node 
 
     
 }
