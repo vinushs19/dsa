@@ -53,7 +53,7 @@ class linkedlist {
         Node tem1=new Node(1);
         
         Node tem2=new Node(1);
-         while (head.data!=null) {
+         while (head.data!=) {
             
             
          }
