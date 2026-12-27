@@ -54,7 +54,7 @@ class linkedlist {
          Node dum2=new Node(1);
         while (dum!=null) {
            if (dum.data==exist) {
-            dum2=d
+            dum2=dum
            } 
             dum=dum.next;
             
