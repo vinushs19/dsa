@@ -20,7 +20,6 @@ public class DSA {
         
         l.print();
         // }
-        String s=l.toString();
         
     }
 }
