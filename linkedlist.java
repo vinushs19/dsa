@@ -5,7 +5,7 @@ class linkedlist {
 
     linkedlist(int data) {
         node fir=new  node(data);
-        head.data = f;
+        head.data = fir;
     }
 
     // node main = head;
