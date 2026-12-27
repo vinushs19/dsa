@@ -57,7 +57,7 @@ class linkedlist {
             if (refh.data==exist) {
                 refh=refh.next;
                 continue;}
-            insert(refh.data,2);
+            insert(,2);
             refh=refh.next;
             
         }
