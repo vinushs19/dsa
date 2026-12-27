@@ -9,7 +9,7 @@ class linkedlist {
             head=newn;
             
         }
-        el
+        else
        
     }
 
