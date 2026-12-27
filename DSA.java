@@ -14,7 +14,7 @@ public class DSA {
     public static void main(String[] args) {
         linkedlist l=new linkedlist();
         int i=0;
-        // while (true) {
+        while (true) {
             l.add(++i);
        
         
