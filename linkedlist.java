@@ -9,8 +9,7 @@ class Node {
     }
 }
 
-// 2. LinkedList class containing the add method from your image
-public class LinkedList {
+// 2. LinkedList class containing the add method from your imageclass LinkedList {
     Node head = null;
 
     public void add(int data) {
