@@ -25,9 +25,8 @@ class linkedlist {
         System.out.println("null");
     }
 
-    
-
 }
+
 class Node {
     int data;
     Node next;
