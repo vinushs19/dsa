@@ -9,4 +9,10 @@ class linkedlist {
 
     
 }
-cl
+/**
+ * Innermyds
+ */
+public class Innermyds {
+
+    
+}
