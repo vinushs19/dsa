@@ -4,6 +4,7 @@ class linkedlist {
     node head = null;
 
     linkedlist(int data) {
+        
         head.data = data;
     }
 
