@@ -16,9 +16,6 @@ public class DSA {
         while (true) {
             
         }
-        l.add(5);
         
-        
-        l.print();
     }
 }
