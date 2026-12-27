@@ -1,4 +1,3 @@
-
 class linkedList {
     Node head = null;
 
