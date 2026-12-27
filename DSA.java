@@ -20,6 +20,7 @@ public class DSA {
         
         
         }
+        l.printList();
         
     }
 }
