@@ -1,44 +1,49 @@
-package dsa;
+// 1. Node class representing each element in the list
+class Node {
+    int data;
+    Node next;
 
-class linkedlist {
-    node head =new  node();
-
-    linkedlist(int data) {
-        node fir=new  node(data);
-        head = fir;
+    public Node(int data) {
+        this.data = data;
+        this.next = null;
     }
-
-    node main = head;
-
-    void add(int data) {
-        node sum = new node(data);
-        
-        while (main.next != null) {
-            main = main.next;
-        }
-        main.next = sum;
-        head = main;
-    }
-
-    void print() {
-        node nn = head;
-        while (nn.next != null) {
-            System.out.println();
-            System.out.print(nn.data+" ");
-            nn = nn.next;
-        }
-        System.out.print(nn.data);
-    }
-
 }
 
-class node {
-    int data;
-    node next;
-    node(int data ){
-        this.data=data;
-        this.next=null;
-    }
-    node(){}
+// 2. LinkedList class containing the add method from your image
+public class LinkedList {
+    Node head = null;
 
+    public void add(int data) {
+        Node newNode = new Node(data);
+
+        if (head == null) {
+            head = newNode;
+        } else {
+            Node current = head;
+            while (current.next != null) {
+                current = current.next;
+            }
+            current.next = newNode;
+        }
+    }
+
+    // Helper method to display the list
+    public void printList() {
+        Node current = head;
+        while (current != null) {
+            System.out.print(current.data + " -> ");
+            current = current.next;
+        }
+        System.out.println("null");
+    }
+
+    // 3. Main method to run and test the code
+    public static void main(String[] args) {
+        LinkedList list = new LinkedList();
+        list.add(10);
+        list.add(20);
+        list.add(30);
+
+        list.printList(); // Output: 10 -> 20 -> 30 -> null
+    }
 }
