@@ -7,6 +7,7 @@ class linkedlist {
         Node newn=new Node(data);
         if (head==null) {
             
+            
         }
        
     }
