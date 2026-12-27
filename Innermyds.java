@@ -5,7 +5,7 @@ class myds {
 
 }
 class linkedlist {
-    vi
+    void add
 
 
     
