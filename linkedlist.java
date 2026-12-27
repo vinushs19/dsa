@@ -15,7 +15,7 @@ class linkedlist {
                 ref=ref.next;
                 
             }
-            ref.next=n
+            ref.next=newn;
         }
        
     }
