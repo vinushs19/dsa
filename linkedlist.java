@@ -53,9 +53,9 @@ class linkedlist {
          Node dum = head;
          Node dum2=head;
         while (dum!=null) {
-           if (dum.data==9) {
+           if (dum.data==exist) {
             System.out.println(dum.data+"\n"+dum2.data);
-            
+
             
            } 
 
