@@ -20,7 +20,8 @@ class linkedlist {
         head=main;
     }
     void  print (){
-        no
+        node nn=head;
+        
     }
 
 
