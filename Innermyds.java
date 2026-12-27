@@ -12,6 +12,7 @@ class linkedlist {
 
     }
     void add(int data){
+        
 
     }
 
