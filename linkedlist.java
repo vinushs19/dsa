@@ -50,8 +50,7 @@ class linkedlist {
     }
 
     public void delet(int i) {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'delet'");
+        
     }
 
 }
