@@ -30,6 +30,7 @@ class linkedlist {
             p=p.next;
             
         }
+        System.out.println();
         if (head == null) {
             System.out.println("Null");
             
