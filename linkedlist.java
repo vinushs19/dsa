@@ -10,7 +10,7 @@ class linkedlist {
             
         }
         else{
-            Node ref=
+            Node ref=head;
         }
        
     }
