@@ -29,7 +29,7 @@ class linkedlist {
             p=p.next;
             
         }
-        if (condition) {
+        if (p==null) {
             
         }
     }
