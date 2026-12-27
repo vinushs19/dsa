@@ -28,14 +28,7 @@ class linkedList {
     }
 
     // 3. Main method to run and test the code
-    public static void mmain(String[] args) {
-        linkedList list = new LinkedList();
-        list.add(10);
-        list.add(20);
-        list.add(30);
 
-        list.printList(); // Output: 10 -> 20 -> 30 -> null
-    }
 }
 class Node {
     int data;
