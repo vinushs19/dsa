@@ -4,37 +4,49 @@ class linkedlist {
     Node head = null;
 
     public void add(int data) {
-        Node newn=new Node(data);
-        if (head==null) {
-            head=newn;
-            
-        }
-        else{
-            Node ref=head;
-            while (ref.next!=null) {
-                ref=ref.next;
-                
+        Node newn = new Node(data);
+        if (head == null) {
+            head = newn;
+
+        } else {
+            Node ref = head;
+            while (ref.next != null) {
+                ref = ref.next;
+
             }
-            ref.next=newn;
+            ref.next = newn;
         }
-       
+
     }
 
-    // Helper method to display the list
     public void printList() {
-        
-        Node p=head;
-        while (p!=null) {
-            System.out.print(p.data+" ");
-            
-            p=p.next;
-            
+
+        Node p = head;
+        while (p != null) {
+            System.out.print(p.data + " ");
+
+            p = p.next;
+
         }
         System.out.println();
         if (head == null) {
             System.out.println("Null");
-            
+
         }
+    }
+
+    void insert(int exist, int neone) {
+        Node dum = head;
+
+        while (dum != null) {
+            if (dum.data == exist) {
+                dum.data = neone;
+                break;
+            }
+            dum=dum.next;
+
+        }
+
     }
 
 }
