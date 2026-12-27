@@ -24,7 +24,7 @@ class linkedlist {
         node nn = head;
         while (nn.next != null) {
             System.out.println();
-            System.out.print(nn.data);
+            System.out.print(nn.data+"");
             nn = nn.next;
         }
         System.out.print(nn.data);
