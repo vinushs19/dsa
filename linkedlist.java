@@ -33,6 +33,6 @@ class linkedlist {
 class node {
     int data;
     node next;
-    node
+    node(){}
 
 }
