@@ -13,6 +13,7 @@ class linkedlist {
             Node ref=head;
             while (ref.next!=null) {
                 
+                
             }
         }
        
