@@ -57,6 +57,7 @@ class linkedlist {
                 dum2=dum2.next;
                 if (dum2==null) {
                     
+                    
                 }
                 dum=dum2.next;
                 
