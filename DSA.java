@@ -18,7 +18,7 @@ public class DSA {
             l.add(i++);
         
         String s=l.toString();
-        System.out.println();
+        System.out.println(s);
         
         l.print();
         // }
