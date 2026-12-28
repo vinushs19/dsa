@@ -2,6 +2,7 @@ package dsa;
 
 class linkedlist {
     Node head = null;
+    Node temp = null;
 
     public void add(int data) {
         Node newn = new Node(data);
@@ -10,6 +11,22 @@ class linkedlist {
 
         } else {
             Node ref = head;
+            while (ref.next != null) {
+                ref = ref.next;
+
+            }
+            ref.next = newn;
+        }
+
+    }
+
+    public void tempadd(int data) {
+        Node newn = new Node(data);
+        if (temp == null) {
+            temp = newn;
+
+        } else {
+            Node ref = temp;
             while (ref.next != null) {
                 ref = ref.next;
 
@@ -35,7 +52,24 @@ class linkedlist {
         }
     }
 
-    void insert(int exist, int neone) {
+    public void printList(Node n) {
+
+        Node p = n;
+        while (p != null) {
+            System.out.print(p.data + " ");
+
+            p = p.next;
+
+        }
+        System.out.println();
+        if (n == null) {
+            System.out.println("Null");
+
+        }
+
+    }
+
+    void update(int exist, int neone) {
         Node dum = head;
 
         while (dum != null) {
@@ -43,34 +77,46 @@ class linkedlist {
                 dum.data = neone;
                 break;
             }
-            dum=dum.next;
+            dum = dum.next;
 
         }
 
     }
 
     public void delet(int exist) {
-        
-        Node refh=head;
-        Node refh1=head;
-        Node nn=null;
-        
-        
-        while (refh!=null || refh1==null) {
-            if (refh.data==exist) {
-                refh=refh.next;
-                continue;}
-               int v=refh.data;
-            insert(refh1.data,refh.data);
-            refh=refh.next;
-            refh1=refh1.next;
-            if (refh.data==v) {
-                refh=nn; 
+        temp = null;
+        Node refh = head;
 
-                
+        while (refh != null) {
+            if (refh.data != exist) {
+                tempadd(refh.data);
             }
+            refh = refh.next;
+
+        }
+
+        head = temp;
+
+    }
+    void insertbet(int pre,int aft,int newmid){
+        temp=null;
+        Node refh=head;
+      
+        while (refh.data!=aft) {
+            tempadd(refh.data);
+            refh=refh.next;
+        }
+        tempadd(newmid);
+        tempadd(refh.data);
+        refh=refh.next;
+
+        while ( refh!=null) {
+            tempadd(refh.data);
+            refh=refh.next;
             
         }
+        head=temp;
+
     }
 
 }

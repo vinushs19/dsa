@@ -22,8 +22,9 @@ public class DSA {
         }
         // l.insert(10,9);
         l.printList();
-        l.delet(10);
+     
+        l.insertbet(1, 4, 550);l.printList();
+        l.insertbet(1, 550, 444);
         l.printList();
-
     }
 }
