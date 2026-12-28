@@ -6,7 +6,19 @@ public class ggg {
 }
 age dsa;
 
-import java.util.stream.*;
+    public static void main(String[] args) {
+        linkedlist l = new linkedlist();
+                        int i = 0;
+        sort.merge(val);
+                                        while (i < val.length) {
+            l.add(val[i]);
+                                                                    i++;
+                                                                                                            }
+                                                                                                                                                                                        // l.insert(10,9);
+                                                                                                                                                                                                l.printList();
+     
+                                                                                                                                                                                                        l.insertbet(1, 4, 550);l.printList();
+        l.                                                                                                                                                                                                        // import java.util.stream.*;
 
 public class DSA {
     static Search serach = new Search();
