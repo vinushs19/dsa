@@ -171,6 +171,8 @@ public class queue {
             System.out.print(arg[i]+",");
 
         }
+        
+            System.out.println();
 
     }
      private void cpy(int[] temp, int[] arg) {
