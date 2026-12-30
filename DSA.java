@@ -16,7 +16,8 @@ public class DSA {
 
     public static void main(String[] args) {
         q.add(1);
-        // q.add(1);q.add(1);
+        // q.add(1);
+        // q.add(1);
         q.print();
 
         
