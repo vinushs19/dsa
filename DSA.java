@@ -18,7 +18,7 @@ public class DSA {
        for(int i=1;i<=11;i++){
         q.enqueu(i);
        }
-       
+       q.
         q.print();
 
         
