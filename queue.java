@@ -153,7 +153,7 @@ public class queue {
    
     void dequeu(){
         if (siz>0) {
-            
+            sys
             temp=new int[siz];
             siz--;
             cpy(temp, arg);
