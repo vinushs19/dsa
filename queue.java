@@ -131,7 +131,7 @@ class Node {
     }
 }
 public class queue{
-    int[] arg={0,0};
+    int[] arg={0,0,0,0,0};
     int siz=0;
     void add(int val){
         siz++;
