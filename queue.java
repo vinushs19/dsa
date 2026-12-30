@@ -139,7 +139,7 @@ public class queue{
         arg[siz-1]=val;
     }
     void print(){
-        sys
+        System.out.println();
     }
 
     
