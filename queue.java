@@ -131,7 +131,7 @@ class Node {
     }
 }
 public class queue{
-    int
+    int[] arg;
 
     
 }
