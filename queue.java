@@ -159,7 +159,7 @@ public class queue {
 
     void print() {
         for (int i = 0; i < arg.length; i++) {
-            System.out.print(arg[i]);
+            System.out.print(arg[i]+"");
 
         }
 
