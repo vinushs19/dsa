@@ -135,7 +135,7 @@ public class queue{
     int siz=0;
     void add(int val){
         siz++;
-        arg=new int[s]
+        arg=new int[siz]
 
 
     }
