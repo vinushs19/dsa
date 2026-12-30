@@ -156,7 +156,7 @@ public class queue {
         }
 
     }
-    void dequeu()
+    void dequeu(int val)
 
     void print() {
         for (int i = 0; i < arg.length; i++) {
