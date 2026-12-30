@@ -155,7 +155,7 @@ public class queue {
         if (siz>0) {
                        
         }
-        siz--;
+        
 
 
 
