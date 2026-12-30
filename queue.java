@@ -152,6 +152,7 @@ public class queue {
 
    
     void dequeu(int val){
+        siz--;
         
 
     }
