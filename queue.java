@@ -179,7 +179,7 @@ public class queue {
 
         }
         private void dcpy(int[] temp, int[] arg) {
-        for (int i = 0; i < arg.length; i++) {
+        for (int i = 1; i < arg.length; i++) {
             temp[i] = arg[i];
 
         }
