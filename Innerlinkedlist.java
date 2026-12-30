@@ -130,3 +130,10 @@ class Node {
         this.next = null;
     }
 }
+/**
+ * Innerlinkedlist
+ */
+public class Innerlinkedlist {
+
+    
+}
