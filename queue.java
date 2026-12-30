@@ -153,7 +153,7 @@ public class queue {
    
     void dequeu(){
         if (siz>0) {
-            System.out.println("after dequeue");
+            
             temp=new int[siz];
             siz--;
             cpy(temp, arg);
