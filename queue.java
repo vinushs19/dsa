@@ -140,7 +140,7 @@ public class queue {
     void add(int val) {
         if (siz != 0) {
              temp = new int[siz];
-             
+             c
 
 
 
