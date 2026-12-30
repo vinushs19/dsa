@@ -151,7 +151,7 @@ public class queue {
     }
 
    
-    void dequeu(int val){
+    void dequeu(){
         if (siz>0) {
             temp=new int[siz];
             siz--;
