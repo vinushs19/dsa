@@ -149,15 +149,9 @@ public class queue {
         cpy(arg,temp);
     }
 
-    private void cpy(int[] temp, int[] arg) {
-        for (int i = 0; i < arg.length; i++) {
-            temp[i] = arg[i];
-
-        }
-
-    }
+   
     void dequeu(int val){
-        
+
     }
 
     void print() {
