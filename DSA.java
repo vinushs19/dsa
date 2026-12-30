@@ -11,6 +11,7 @@ public class DSA {
     static int randomInt;
     static int vals[] = IntStream.range(1, 100).toArray();
     static Prop p = new Prop();
+    static 
 
     public static void main(String[] args) {
         
