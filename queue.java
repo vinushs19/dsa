@@ -141,6 +141,7 @@ public class queue{
     }
     private  void cpy(int[] temp,int[] arg){
         
+
     }
     void print(){
         for(int i=0;i<arg.length;i++){
