@@ -157,6 +157,7 @@ public class queue {
             siz--;
             cpy(temp, arg);
             arg=new int[siz];
+            
                        
         }
         
