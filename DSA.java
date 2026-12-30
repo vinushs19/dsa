@@ -15,7 +15,7 @@ public class DSA {
     static queue q=new queue();
 
     public static void main(String[] args) {
-       for(int i=0;i<=11;i++){
+       for(int i=1;i<=11;i++){
         q.add(i);
        }
         q.print();
