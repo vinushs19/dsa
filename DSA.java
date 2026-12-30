@@ -19,7 +19,7 @@ public class DSA {
         // // q.add(1);
         // q.add(2);
         // q.print();
-        int vval
+        int vval=new int[]
         System.out.println(val.length);
 
         
