@@ -19,7 +19,7 @@ public class DSA {
         q.enqueu(i);
        }
        q.print();
-       q.dequeu();
+       q.dequeu();q.dequeu();q.dequeu();q.dequeu();q.dequeu();
         q.print();
 
         
