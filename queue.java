@@ -159,6 +159,7 @@ public class queue {
             cpy(temp, arg);
             arg=new int[siz];
             dcpy( arg,temp);
+            temp=
                        
         }
         
