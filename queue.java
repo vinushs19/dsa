@@ -139,7 +139,7 @@ public class queue{
         arg[siz-1]=val;
     }
     void print(){
-        for(int i=0;i<arg.length;i++)
+        for(int i=0;i<arg.length;i++){}
         System.out.print();
     }
 
