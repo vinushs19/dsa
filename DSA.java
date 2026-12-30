@@ -20,6 +20,7 @@ public class DSA {
        }
        q.print();
        q.dequeu();q.dequeu();q.dequeu();q.dequeu();q.dequeu();q.dequeu();q.dequeu();q.dequeu();
+       System.out.println("after dequeue");
         q.print();
 
         
