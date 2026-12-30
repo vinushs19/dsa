@@ -138,7 +138,7 @@ public class queue{
         
         i
         temp=new int[siz];
-
+        siz++;
         arg=new int[siz];
         arg[siz-1]=val;
     }
