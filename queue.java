@@ -148,7 +148,7 @@ public class queue{
     }
     void print(){
         for(int i=0;i<arg.length;i++){
-           temp[]=arg[i];
+           temp[i]=arg[i];
 
         }
         
