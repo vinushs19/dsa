@@ -137,7 +137,7 @@ public class queue {
     int[] temp=new int[0];
     int siz = 0;
 
-    void add(int val) {
+    void enqueu(int val) {
         if (siz != 0) {
              temp = new int[siz];
              cpy(temp, arg);
