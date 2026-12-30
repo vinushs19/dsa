@@ -137,7 +137,7 @@ public class queue {
     int[] temp;
     int siz = 0;
 
-    void add(int val) {F
+    void add(int val) {
         if (siz != 0) {
 
         }
