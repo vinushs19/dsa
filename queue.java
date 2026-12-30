@@ -140,7 +140,10 @@ public class queue{
         arg[siz-1]=val;
     }
     private  void cpy(int[] temp,int[] arg){
-        
+         for(int i=0;i<arg.length;i++){
+            System.out.print(arg[i]);
+
+        }
 
     }
     void print(){
