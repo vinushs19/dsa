@@ -1,6 +1,6 @@
 package dsa;
 
-sealed class Prop permits Sort,ssort {
+sealed class Prop permits Sort {
     public void swap(int minindex, int maxindex, int[] arg) {
         int temp = arg[maxindex];
         arg[maxindex] = arg[minindex];
