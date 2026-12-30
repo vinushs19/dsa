@@ -138,7 +138,7 @@ public class queue{
         arg=new int[siz];
         arg[siz-1]=val;
     }
-    void
+    void print
 
     
 }
