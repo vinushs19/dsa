@@ -141,9 +141,6 @@ public class queue {
         if (siz != 0) {
              temp = new int[siz];
              cpy(temp, arg);
-
-
-
         }
        
         siz++;
