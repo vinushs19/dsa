@@ -130,7 +130,7 @@ class Node {
         this.next = null;
     }
 }
-public class q {
+public class qu {
 
     
 }
