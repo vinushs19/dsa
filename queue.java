@@ -161,5 +161,12 @@ public class queue {
         }
 
     }
+     private void cpy(int[] temp, int[] arg) {
+        for (int i = 0; i < arg.length; i++) {
+            temp[i] = arg[i];
+
+        }
+
+    }
 
 }
