@@ -1,1 +1,27 @@
-echo Hello World > text.txt && notepad text.txt
+(() => {
+  const codeToInsert = `import pandas as pd
+
+data = []
+for _ in range(3):
+    row = [int(x) for x in input().strip().split(',')]
+    data.append(row)
+
+df = pd.DataFrame(data)
+print(df)
+print(df.shape)`;
+
+  // 2. Check if E-Box is using Monaco Editor
+  if (window.monaco && window.monaco.editor) {
+    const models = window.monaco.editor.getModels();
+    if (models.length > 0) {
+      models[0].setValue(codeToInsert);
+      console.log('Inserted into Monaco Editor');
+      return;
+    }
+  }
+
+
+
+
+
+})();
