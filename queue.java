@@ -98,24 +98,25 @@ class linkedlist {
         head = temp;
 
     }
-    void insertbet(int pre,int aft,int newmid){
-        temp=null;
-        Node refh=head;
-      
-        while (refh.data!=aft) {
+
+    void insertbet(int pre, int aft, int newmid) {
+        temp = null;
+        Node refh = head;
+
+        while (refh.data != aft) {
             tempadd(refh.data);
-            refh=refh.next;
+            refh = refh.next;
         }
         tempadd(newmid);
         tempadd(refh.data);
-        refh=refh.next;
+        refh = refh.next;
 
-        while ( refh!=null) {
+        while (refh != null) {
             tempadd(refh.data);
-            refh=refh.next;
-            
+            refh = refh.next;
+
         }
-        head=temp;
+        head = temp;
 
     }
 
@@ -130,34 +131,36 @@ class Node {
         this.next = null;
     }
 }
-public class queue{
+
+public class queue {
     int[] arg;
     int[] temp;
-    int siz=0;
-    void add(int val){
-        if (siz!=0){
-            
-            
+    int siz = 0;
+
+    void add(int val) {
+        if (siz != 0) {
+
         }
-        temp=new int[siz];
+        temp = new int[siz];
         siz++;
-        arg=new int[siz];
-        arg[siz-1]=val;
+        arg = new int[siz];
+        arg[siz - 1] = val;
     }
-    private  void cpy(int[] temp,int[] arg){
-         for(int i=0;i<arg.length;i++){
-            temp[i]=arg[i];
+
+    private void cpy(int[] temp, int[] arg) {
+        for (int i = 0; i < arg.length; i++) {
+            temp[i] = arg[i];
 
         }
 
     }
-    void print(){
-        for(int i=0;i<arg.length;i++){
+
+    void print() {
+        for (int i = 0; i < arg.length; i++) {
             System.out.print(arg[i]);
 
         }
-        
+
     }
 
-    
 }
