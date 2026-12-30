@@ -155,7 +155,7 @@ public class queue {
         if (siz>0) {
             temp=new int[siz];
             siz--;
-            c
+            cpy(temp, arg);
             arg=new int[siz];
                        
         }
