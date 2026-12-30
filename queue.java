@@ -154,7 +154,7 @@ public class queue {
     void dequeu(int val){
         if (siz>0) {
             siz--;
-            
+            cp
             arg=new int[siz];
                        
         }
