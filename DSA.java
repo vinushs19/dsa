@@ -12,7 +12,7 @@ public class DSA {
     static int vals[] = IntStream.range(1, 100).toArray();
     static Prop p = new Prop();
     static linkedlist l = new linkedlist();
-    static queue q=
+    static queue q=ne
 
     public static void main(String[] args) {
 
