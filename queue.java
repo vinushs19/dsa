@@ -145,7 +145,7 @@ public class queue {
        
         siz++;
         arg = new int[siz];
-        arg[siz - 1] = val;
+        arg[t] = val;
     }
 
     private void cpy(int[] temp, int[] arg) {
