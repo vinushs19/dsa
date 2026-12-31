@@ -9,7 +9,8 @@ class linkedlist {
         if (head == null) {
             head = newn;
 
-        } else {
+        } 
+        else {
             Node ref = head;
             while (ref.next != null) {
                 ref = ref.next;
@@ -17,7 +18,6 @@ class linkedlist {
             }
             ref.next = newn;
         }
-
     }
 
     public void tempadd(int data) {
